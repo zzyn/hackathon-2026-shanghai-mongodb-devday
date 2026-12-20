@@ -1,4 +1,6 @@
 # MongoDB GenAI Developer Day Notebooks
+> **2026-07-18 Shanghai MongoDB Meetup:** the four GenAI Developer Day workshops I took at the meetup — vector search, RAG, AI agents and agent memory, all on MongoDB. The content is MongoDB's own, copied from [mongodb-developer/genai-devday-notebooks](https://github.com/mongodb-developer/genai-devday-notebooks).
+
 This repository contains all the workshops delivered at MongoDB's GenAI Developer Days. To find Developer Days happening in your city, check our [Events](https://www.mongodb.com/events) page. 
 
 If you are unable to attend a Developer Day, you can work through the content and hands-on labs on your own:
